@@ -1,0 +1,13 @@
+.build
+.mbed
+projectfiles
+*.py*
+BUILD
+compile_commands.json
+.clangd
+.cache
+mbed-os
+VL53L0X
+esp8266-oled-ssd1306
+SSD1306
+mbed_oled_ssd1306
